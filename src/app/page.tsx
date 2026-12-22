@@ -127,14 +127,14 @@ export default function HomePage() {
               />
             </div>
 
-            {/* Subtle Brand Mark in upper right */}
-            <div className="hidden md:flex absolute top-6 right-10 z-10 items-center gap-3 opacity-80">
+            {/* MR. PPK Brand Logo — visible on mobile & desktop */}
+            <div className="absolute top-6 left-1/2 -translate-x-1/2 md:left-auto md:translate-x-0 md:top-10 md:right-12 z-10 flex items-center justify-center pointer-events-none">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/mr-ppk-logo.png"
                 alt="MR. PPK"
-                className="h-12 w-auto object-contain"
-                style={{ filter: 'drop-shadow(0 4px 20px rgba(0,0,0,0.8))' }}
+                className="h-24 sm:h-28 md:h-36 w-auto object-contain"
+                style={{ filter: 'drop-shadow(0 8px 32px rgba(0,0,0,0.9))' }}
               />
             </div>
 
